@@ -1,0 +1,5 @@
+# 直接依赖（不锁版本，方便按周升级）
+# 完整锁定版本用：pip freeze > requirements.lock.txt
+openai
+python-dotenv
+rich
